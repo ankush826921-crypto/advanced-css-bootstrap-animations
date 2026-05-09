@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 3 - Advanced CSS & Responsive Design</title>
+  <!-- Bootstrap 5 CSS (CDN) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation Bar (Bootstrap) -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">✨ Advanced UI</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+          <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section (with custom animation) -->
+  <section id="home" class="hero-section text-center text-white d-flex align-items-center">
+    <div class="container">
+      <h1 class="display-1 fw-bold animate-slide-down">Welcome to Future</h1>
+      <p class="lead animate-fade-in">Responsive • Modern • Animated</p>
+      <button class="btn btn-primary btn-lg pulse-btn mt-3">Explore Now</button>
+    </div>
+  </section>
+
+  <!-- Services Section (Bootstrap cards + hover transition) -->
+  <section id="services" class="py-5">
+    <div class="container">
+      <h2 class="text-center mb-5 section-title">What We Offer</h2>
+      <div class="row g-4">
+        <div class="col-md-4">
+          <div class="card service-card h-100 text-center p-3">
+            <div class="card-body">
+              <div class="icon-wrapper">🚀</div>
+              <h5 class="card-title">Fast Performance</h5>
+              <p class="card-text">Optimised code and assets for lightning speed.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card service-card h-100 text-center p-3">
+            <div class="icon-wrapper">📱</div>
+            <h5 class="card-title">Fully Responsive</h5>
+            <p class="card-text">Works perfectly on all devices.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card service-card h-100 text-center p-3">
+            <div class="icon-wrapper">🎨</div>
+            <h5 class="card-title">Modern Styling</h5>
+            <p class="card-text">CSS transitions & animations included.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery Section (image hover effect) -->
+  <section id="gallery" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="text-center mb-5 section-title">Gallery</h2>
+      <div class="row g-3">
+        <div class="col-md-4 col-sm-6">
+          <div class="gallery-card">
+            <img src="https://picsum.photos/id/1015/400/300" alt="Landscape" class="img-fluid">
+            <div class="overlay">Mountain View</div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+          <div class="gallery-card">
+            <img src="https://picsum.photos/id/104/400/300" alt="City" class="img-fluid">
+            <div class="overlay">City Lights</div>
+          </div>
+        </div>
+        <div class="col-md-4 col-sm-6">
+          <div class="gallery-card">
+            <img src="https://picsum.photos/id/106/400/300" alt="Flowers" class="img-fluid">
+            <div class="overlay">Blooming Nature</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section (Bootstrap form) -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+          <h2 class="text-center mb-4 section-title">Get In Touch</h2>
+          <form>
+            <div class="mb-3">
+              <input type="text" class="form-control" placeholder="Your Name">
+            </div>
+            <div class="mb-3">
+              <input type="email" class="form-control" placeholder="Email Address">
+            </div>
+            <div class="mb-3">
+              <textarea rows="4" class="form-control" placeholder="Message"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary w-100 pulse-btn">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">&copy; 2025 Advanced CSS Task. All rights reserved.</p>
+  </footer>
+
+  <!-- Bootstrap JS (for responsive navbar toggle) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
